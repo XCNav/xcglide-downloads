@@ -1,2 +1,2 @@
 # xcglide-downloads
-FWb Updates forthe  XCNav Evolution Navigation Display
+Firmware Updates for the XCNav Evolution Navigation Display
